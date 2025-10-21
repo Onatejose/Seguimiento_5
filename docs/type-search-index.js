@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"model","l":"CanoaController"},{"p":"model","l":"ClaseVuelo"},{"p":"model","l":"Descuentable"},{"p":"model","l":"Pasaje"},{"p":"model","l":"Reserva"},{"p":"model","l":"Usuario"},{"p":"model","l":"UsuarioPremium"}];updateSearchResults();
